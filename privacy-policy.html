@@ -1,67 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FieldNote — Privacy Policy</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 720px;
-      margin: 48px auto;
-      padding: 0 24px;
-      color: #1E293B;
-      line-height: 1.6;
-    }
-    h1 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
-    h2 { font-size: 16px; font-weight: 600; margin-top: 32px; }
-    p, li { font-size: 15px; color: #475569; }
-    ul { padding-left: 20px; }
-    .muted { font-size: 13px; color: #78716C; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FieldNote — Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            line-height: 1.6;
+            color: #1E293B;
+            background-color: #FAFAF9;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 4px;
+        }
+        h2 {
+            font-size: 18px;
+            margin-top: 32px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #334155;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .updated {
+            font-size: 14px;
+            color: #78716C;
+            margin-bottom: 4px;
+        }
+        .developer {
+            font-size: 14px;
+            color: #78716C;
+            margin-bottom: 24px;
+        }
+        a {
+            color: #475569;
+        }
+    </style>
 </head>
 <body>
-  <h1>FieldNote — Privacy Policy</h1>
-  <p class="muted">Last updated: June 20, 2026</p>
-  <p class="muted">Developer: Genks — genks.contact@gmail.com</p>
-  <h2>Overview</h2>
-  <p>
-    FieldNote is an offline-first Android application designed for construction
-    site visit reporting. This privacy policy explains how the app handles your data.
-  </p>
-  <h2>Data Collection</h2>
-  <p>FieldNote does <strong>not</strong> collect, transmit, or share any personal data.
-  The app has no backend, no user accounts, and no analytics.
-  The only external interaction is through Google Play for in-app purchases.</p>
-  <h2>Data Storage</h2>
-  <ul>
-    <li>All data (projects, visits, notes, photos) is stored locally on your device.</li>
-    <li>Photos are saved in the app's private storage directory.</li>
-    <li>PDF reports are generated locally and never uploaded anywhere.</li>
-    <li>No data ever leaves your device.</li>
-  </ul>
-  <h2>Permissions</h2>
-  <ul>
-    <li><strong>Camera</strong> — to take photos during site visits.</li>
-    <li><strong>Storage / Media</strong> — to import photos from your gallery
-    and optionally save photos taken by the app.</li>
-  </ul>
-  <p>These permissions are used solely within the app and never for data collection.</p>
-  <h2>In-App Purchases</h2>
-  <p>FieldNote offers an optional Pro subscription to unlock unlimited projects, visits,
-  and photos. Payment transactions are handled entirely by Google Play Billing.
-  FieldNote does not collect, store, or have access to your payment information.
-  You can manage or cancel your subscription at any time through Google Play.</p>
-  <h2>Third-Party Services</h2>
-  <p>FieldNote uses Google Play Billing to process in-app purchases.
-  No advertising, analytics, or tracking services are used.</p>
-  <h2>Data Deletion</h2>
-  <p>All data can be deleted at any time directly within the app, or by uninstalling it.
-  Uninstalling the app removes all locally stored data.</p>
-  <h2>Children</h2>
-  <p>FieldNote is not directed at children under 13.</p>
-  <h2>Contact</h2>
-  <p>For any questions regarding this privacy policy, contact us at:
-  <strong>genks.contact@gmail.com</strong></p>
+
+    <h1>FieldNote — Privacy Policy</h1>
+    <p class="updated">Last updated: June 28, 2026</p>
+    <p class="developer">Developer: Genks — <a href="mailto:genks.contact@gmail.com">genks.contact@gmail.com</a></p>
+
+    <h2>Overview</h2>
+    <p>FieldNote is an offline-first Android application designed for construction site visit reporting. This privacy policy explains how the app handles your data.</p>
+
+    <h2>Data Collection</h2>
+    <p>FieldNote does not collect, transmit, or share any personal data for advertising, analytics, or tracking purposes. The app has no user accounts and no analytics. External interactions are limited to Google Play for in-app purchases and, when the user chooses to use the audio transcription feature, a secure server for speech-to-text processing.</p>
+
+    <h2>Data Storage</h2>
+    <p>All core data (projects, visits, notes, photos) is stored locally on your device. Photos are saved in the app's private storage directory. PDF reports are generated locally and never uploaded anywhere.</p>
+
+    <h2>Audio Transcription (Pro feature)</h2>
+    <p>FieldNote Pro includes an optional audio transcription feature that converts speech to text. When you use this feature, audio is temporarily recorded on your device, sent to our secure server hosted in France (EU) for processing, and the resulting text is inserted into your note.</p>
+    <p>The audio file is deleted from your device immediately after transcription. No audio is stored on our server — it is forwarded to the transcription service, processed, and discarded.</p>
+    <p>This feature is entirely opt-in: audio is only sent when you actively tap the transcription button. If you do not use this feature, no audio data ever leaves your device. You can disable transcription at any time in the app settings.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+        <li><strong>Camera</strong> — to take photos during site visits.</li>
+        <li><strong>Storage / Media</strong> — to import photos from your gallery and optionally save photos taken by the app.</li>
+        <li><strong>Microphone</strong> — to record audio for the transcription feature (Pro only). Audio is used solely for speech-to-text conversion and is never stored.</li>
+    </ul>
+    <p>These permissions are used solely within the app and never for data collection.</p>
+
+    <h2>In-App Purchases</h2>
+    <p>FieldNote offers an optional Pro subscription to unlock unlimited projects, visits, and photos, as well as audio transcription. Payment transactions are handled entirely by Google Play Billing. FieldNote does not collect, store, or have access to your payment information. You can manage or cancel your subscription at any time through Google Play.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>FieldNote uses Google Play Billing to process in-app purchases. The audio transcription feature relies on a third-party speech-to-text service (Mistral AI) hosted in the European Union. Audio data is sent exclusively for transcription and is not retained by the service. No advertising, analytics, or tracking services are used.</p>
+
+    <h2>Data Deletion</h2>
+    <p>All locally stored data can be deleted at any time directly within the app, or by uninstalling it. Uninstalling the app removes all locally stored data. Audio recordings used for transcription are deleted immediately after processing and are not recoverable.</p>
+
+    <h2>Children</h2>
+    <p>FieldNote is not directed at children under 13.</p>
+
+    <h2>Contact</h2>
+    <p>For any questions regarding this privacy policy, contact us at: <a href="mailto:genks.contact@gmail.com">genks.contact@gmail.com</a></p>
+
 </body>
 </html>
